@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - set size limits for emptyDir volumes
+- Update continuation to v2.0.2 (giantswarm/kyverno-playground#31)
 
 ## [0.0.2] - 2026-09-03
 
